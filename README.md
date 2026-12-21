@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Thomas-Lemoine
-- 👀 I’m interested in Math, CS, AI and forecasting
+- 👀 I’m interested in forecasting AI progress
 - 📫 How to reach me : lemoine123thomas@gmail.com
 
 <!---
